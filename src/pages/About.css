@@ -1,29 +1,11 @@
-.about h1, .about h2, .about h3 {
-  margin: 0;
-  font-weight: 400;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-
-.about p {
-  color: #71767a;
-  line-height: 1.55;
-  margin: 6px 0 0;
-}
-
-.about-wrap {
-  width: min(82%, 1300px);
-  margin: 0 auto clamp(54px, 7vw, 100px);
-}
-
 .about-banner {
   background: #edf1f3;
   text-align: center;
-  padding: 60px 20px;
-  margin-bottom: clamp(54px, 7vw, 100px);
+  padding: clamp(40px, 5vw, 90px) 20px;
+  margin-bottom: var(--space);
 }
 
-.about .about-banner h1 {
+.about-banner h1 {
   font-size: clamp(40px, 4.5vw, 70px);
   font-weight: 300;
 }
@@ -33,23 +15,6 @@
   text-decoration: underline;
 }
 
-.about-services {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
-}
-
-.about-services > div {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-}
-
-.about-services img {
-  width: 28px;
-  filter: invert(66%) sepia(17%) saturate(810%) hue-rotate(154deg);
-}
-
 .story {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -57,45 +22,22 @@
   gap: 40px;
 }
 
-.story-photo {
-  position: relative;
-  background: #edf1f3;
-}
-
-.story-photo img {
+.story img {
   display: block;
   width: 100%;
-  aspect-ratio: 1;
-  object-fit: contain;
 }
 
-.story-photo button {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  background: white;
+.story p {
+  margin: 16px 0;
 }
 
 .story .dark-button {
-  margin-top: 24px;
+  margin-top: 12px;
 }
 
-@media (max-width: 950px) {
-  .about-services {
-    grid-template-columns: repeat(2, 1fr);
-  }
-}
-
-@media (max-width: 650px) {
-  .about-wrap {
-    width: 90%;
-  }
-
-  .about-services, .story {
+@media (max-width: 700px) {
+  .story {
     grid-template-columns: 1fr;
+    gap: 24px;
   }
 }

@@ -1,36 +1,3 @@
-.home {
-  --space: clamp(54px, 7vw, 120px);
-}
-
-.home .wrap {
-  width: min(82%, 1300px);
-  margin: 0 auto var(--space);
-}
-
-.home h1, .home h2, .home h3, .home p {
-  margin: 0;
-  font-weight: 400;
-}
-
-.home h1, .home h2, .home h3, .sale span {
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-
-.home h2 {
-  font-size: clamp(22px, 2.1vw, 34px);
-}
-
-.home h3 {
-  font-size: clamp(15px, 1.25vw, 20px);
-}
-
-.home p {
-  color: #71767a;
-  line-height: 1.55;
-  margin-top: 6px;
-}
-
 .hero, .sale {
   position: relative;
   background: #edf1f3;
@@ -83,24 +50,13 @@
   opacity: 0.65;
 }
 
-.services, .product-grid, .home footer {
+.product-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 24px;
 }
 
-.services > div {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-}
-
-.services img {
-  width: 28px;
-  filter: invert(66%) sepia(17%) saturate(810%) hue-rotate(154deg);
-}
-
-.section-heading, .caption, .newsletter {
+.section-heading, .caption {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -110,7 +66,7 @@
   margin-bottom: 22px;
 }
 
-.section-heading button, .newsletter button {
+.section-heading button {
   text-transform: uppercase;
   letter-spacing: 1px;
   font-size: 13px;
@@ -186,64 +142,13 @@
   margin-top: 18px;
 }
 
-.newsletter {
-  background: #222426;
-  color: white;
-  padding: 5%;
-  gap: 24px;
-}
-
-.newsletter p {
-  color: #ddd;
-}
-
-.newsletter form {
-  display: flex;
-  width: 47%;
-}
-
-.newsletter input {
-  width: 100%;
-  min-width: 0;
-  padding: 14px;
-  border: none;
-}
-
-.newsletter button {
-  background: #8bbece;
-  padding: 12px 20px;
-  color: #102731;
-}
-
-.home footer a {
-  display: block;
-  margin-top: 8px;
-}
-
-.home footer a:hover {
-  text-decoration: underline;
-}
-
 @media (max-width: 950px) {
-  .services, .product-grid, .home footer {
+  .product-grid {
     grid-template-columns: repeat(2, 1fr);
-  }
-
-  .newsletter {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-  .newsletter form {
-    width: 100%;
   }
 }
 
 @media (max-width: 650px) {
-  .home .wrap {
-    width: 90%;
-  }
-
   .banner {
     height: auto;
     flex-direction: column;
@@ -271,20 +176,12 @@
     top: 70%;
   }
 
-  .services {
-    grid-template-columns: 1fr;
-  }
-
   .product-grid {
     gap: 22px 12px;
   }
 
-  .photo button, .newsletter button {
+  .photo button {
     font-size: 11px;
     padding: 10px 6px;
-  }
-
-  .newsletter form {
-    flex-direction: column;
   }
 }

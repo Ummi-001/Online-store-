@@ -45,3 +45,140 @@ button {
 .dark-button:hover {
   background: #427b92;
 }
+
+
+:root {
+  --space: clamp(54px, 7vw, 120px);
+}
+
+.wrap {
+  width: min(82%, 1300px);
+  margin: 0 auto var(--space);
+}
+
+main h1, h2, h3, p {
+  margin: 0;
+  font-weight: 400;
+}
+
+h1, h2, h3, .sale span {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+h2 {
+  font-size: clamp(22px, 2.1vw, 34px);
+}
+
+h3 {
+  font-size: clamp(15px, 1.25vw, 20px);
+}
+
+p {
+  color: #71767a;
+  line-height: 1.55;
+  margin-top: 6px;
+}
+
+.services, footer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.services > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.services img {
+  width: 28px;
+  filter: invert(66%) sepia(17%) saturate(810%) hue-rotate(154deg);
+}
+
+.newsletter {
+  background: #222426;
+  color: white;
+  padding: 5%;
+  gap: 24px;
+}
+
+.newsletter p {
+  color: #ddd;
+}
+
+.newsletter form {
+  display: flex;
+  width: 47%;
+}
+
+.newsletter input {
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border: none;
+}
+
+.newsletter button {
+  background: #8bbece;
+  padding: 12px 20px;
+  color: #102731;
+}
+
+footer div a {
+  display: block;
+  margin-top: 8px;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+
+.newsletter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.newsletter button {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 13px;
+}
+
+footer small {
+  grid-column: 1 / -1;
+  border-top: 1px solid #ddd;
+  padding-top: 20px;
+}
+
+@media (max-width: 950px) {
+  .services, footer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .newsletter {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .newsletter form {
+    width: 100%;
+  }
+}
+
+@media (max-width: 650px) {
+  .wrap {
+    width: 90%;
+  }
+
+  .services, footer {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter form {
+    flex-direction: column;
+  }
+}
