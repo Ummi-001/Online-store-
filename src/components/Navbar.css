@@ -4,6 +4,7 @@
 }
 
 .store-header {
+  position: relative;
   width: min(90%, 1300px);
   margin: auto;
   justify-content: space-between;
@@ -34,15 +35,17 @@
   width: 19px;
 }
 
-.store-header dialog {
-  width: min(440px, 94%);
-  border: none;
-  padding: 28px;
-  max-height: 80vh;
-}
-
-.store-header dialog::backdrop {
-  background: #10182077;
+.panel {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  z-index: 2;
+  width: min(440px, 100%);
+  max-height: 70vh;
+  overflow: auto;
+  padding: 24px;
+  background: white;
+  box-shadow: 0 8px 24px #0002;
 }
 
 .store-header h2 {

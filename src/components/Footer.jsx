@@ -1,3 +1,4 @@
+import { HashLink } from "react-router-hash-link";
 import { Link } from "react-router-dom";
 import logo from "../assets/logo.png";
 
@@ -10,13 +11,13 @@ export default function Footer() {
       </div>
       <div>
         <h3>Quick links</h3>
-        <Link to="/">Home</Link>
-        <Link to="/about">About Us</Link>
+        <HashLink to="/#top">Home</HashLink>
+        <HashLink to="/about#top">About Us</HashLink>
       </div>
       <div>
         <h3>Shop</h3>
-        <Link to="/#phones">Mobile phones</Link>
-        <Link to="/#watches">Smart watches</Link>
+        <HashLink to="/#phones">Mobile phones</HashLink>
+        <HashLink to="/#watches">Smart watches</HashLink>
       </div>
       <div>
         <h3>Stay updated</h3>
