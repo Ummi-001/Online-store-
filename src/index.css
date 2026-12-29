@@ -1,9 +1,47 @@
-body {
-  margin: 0;
-  font-family: Arial, sans-serif;
+@import "@fontsource-variable/jost/index.css";
+
+* {
+  box-sizing: border-box;
 }
 
-nav {
-  display: flex;
-  gap: 24px;
+body {
+  margin: 0;
+  font-family: "Jost Variable", Arial, sans-serif;
+  color: #25272a;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button, input {
+  font: inherit;
+}
+
+button {
+  border: none;
+  background: none;
+  padding: 0;
+  color: inherit;
+  cursor: pointer;
+}
+
+.logo {
+  display: block;
+  width: 128px;
+}
+
+.dark-button {
+  display: inline-block;
+  padding: 14px 32px;
+  background: #212326;
+  color: white;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.dark-button:hover {
+  background: #427b92;
 }

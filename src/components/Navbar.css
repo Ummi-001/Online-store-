@@ -1,0 +1,94 @@
+.store-header, .store-header nav, .tools, .tools button, .item {
+  display: flex;
+  align-items: center;
+}
+
+.store-header {
+  width: min(90%, 1300px);
+  margin: auto;
+  justify-content: space-between;
+  min-height: 76px;
+}
+
+.store-header nav {
+  gap: 40px;
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.store-header nav a:hover, .store-header nav .active {
+  color: #488099;
+}
+
+.tools {
+  gap: 18px;
+}
+
+.tools button {
+  gap: 4px;
+  min-height: 40px;
+}
+
+.tools img {
+  width: 19px;
+}
+
+.store-header dialog {
+  width: min(440px, 94%);
+  border: none;
+  padding: 28px;
+  max-height: 80vh;
+}
+
+.store-header dialog::backdrop {
+  background: #10182077;
+}
+
+.store-header h2 {
+  margin: 0 0 20px;
+  font-weight: 400;
+}
+
+.store-header input {
+  padding: 10px;
+  width: 100%;
+  margin: 8px 0 16px;
+}
+
+.close {
+  float: right;
+  font-size: 26px;
+}
+
+.item {
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.item img {
+  width: 45px;
+}
+
+.item button {
+  margin-left: auto;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .store-header {
+    flex-wrap: wrap;
+    padding: 10px 0;
+  }
+
+  .store-header nav {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    margin-top: 8px;
+  }
+
+  .logo {
+    width: 105px;
+  }
+}

@@ -1,0 +1,290 @@
+.home {
+  --space: clamp(54px, 7vw, 120px);
+}
+
+.home .wrap {
+  width: min(82%, 1300px);
+  margin: 0 auto var(--space);
+}
+
+.home h1, .home h2, .home h3, .home p {
+  margin: 0;
+  font-weight: 400;
+}
+
+.home h1, .home h2, .home h3, .sale span {
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.home h2 {
+  font-size: clamp(22px, 2.1vw, 34px);
+}
+
+.home h3 {
+  font-size: clamp(15px, 1.25vw, 20px);
+}
+
+.home p {
+  color: #71767a;
+  line-height: 1.55;
+  margin-top: 6px;
+}
+
+.hero, .sale {
+  position: relative;
+  background: #edf1f3;
+}
+
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: clamp(420px, 34vw, 640px);
+}
+
+.banner > div {
+  width: 55%;
+}
+
+.banner > img {
+  width: 45%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.home h1, .sale h2 {
+  font-size: clamp(46px, 4.75vw, 86px);
+  font-weight: 300;
+  letter-spacing: 0.01em;
+  line-height: 1.14;
+  margin-bottom: 32px;
+}
+
+.hero > button {
+  position: absolute;
+  right: 2%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 5%;
+}
+
+.hero > button:first-child {
+  left: 2%;
+  transform: translateY(-50%) rotate(180deg);
+}
+
+.hero button img {
+  width: 100%;
+  opacity: 0.22;
+}
+
+.hero button:hover img {
+  opacity: 0.65;
+}
+
+.services, .product-grid, .home footer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.services > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.services img {
+  width: 28px;
+  filter: invert(66%) sepia(17%) saturate(810%) hue-rotate(154deg);
+}
+
+.section-heading, .caption, .newsletter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section-heading {
+  margin-bottom: 22px;
+}
+
+.section-heading button, .newsletter button {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 13px;
+}
+
+.section-heading button {
+  border-bottom: 1px solid;
+}
+
+.photo {
+  position: relative;
+}
+
+.photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 310 / 385;
+  object-fit: cover;
+}
+
+.photo button {
+  position: absolute;
+  bottom: 14px;
+  left: 10%;
+  width: 80%;
+  padding: 12px 4px;
+}
+
+@media (hover: hover) {
+  .photo button {
+    opacity: 0;
+    transition: opacity 0.2s;
+  }
+
+  .photo:hover button, .photo button:focus {
+    opacity: 1;
+  }
+}
+
+.caption {
+  margin-top: 12px;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.caption span {
+  color: #49809a;
+  font-size: 18px;
+}
+
+.dots {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.dots button {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #ccc;
+  border: 7px solid white;
+}
+
+.dots button[aria-pressed="true"] {
+  background: #282828;
+}
+
+.sale span {
+  font-size: 22px;
+}
+
+.sale h2 {
+  margin-top: 18px;
+}
+
+.newsletter {
+  background: #222426;
+  color: white;
+  padding: 5%;
+  gap: 24px;
+}
+
+.newsletter p {
+  color: #ddd;
+}
+
+.newsletter form {
+  display: flex;
+  width: 47%;
+}
+
+.newsletter input {
+  width: 100%;
+  min-width: 0;
+  padding: 14px;
+  border: none;
+}
+
+.newsletter button {
+  background: #8bbece;
+  padding: 12px 20px;
+  color: #102731;
+}
+
+.home footer a {
+  display: block;
+  margin-top: 8px;
+}
+
+.home footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 950px) {
+  .services, .product-grid, .home footer {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .newsletter {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .newsletter form {
+    width: 100%;
+  }
+}
+
+@media (max-width: 650px) {
+  .home .wrap {
+    width: 90%;
+  }
+
+  .banner {
+    height: auto;
+    flex-direction: column;
+    text-align: center;
+    padding-top: 42px;
+    gap: 24px;
+  }
+
+  .banner > div {
+    width: 90%;
+  }
+
+  .banner > img {
+    width: 80%;
+    height: 260px;
+  }
+
+  .home h1, .sale h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+
+  .hero > button {
+    width: 9%;
+    top: 70%;
+  }
+
+  .services {
+    grid-template-columns: 1fr;
+  }
+
+  .product-grid {
+    gap: 22px 12px;
+  }
+
+  .photo button, .newsletter button {
+    font-size: 11px;
+    padding: 10px 6px;
+  }
+
+  .newsletter form {
+    flex-direction: column;
+  }
+}
