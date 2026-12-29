@@ -46,9 +46,7 @@
   opacity: 0.22;
 }
 
-.hero button:hover img {
-  opacity: 0.65;
-}
+
 
 .product-grid {
   display: grid;
@@ -87,25 +85,6 @@
   object-fit: cover;
 }
 
-.photo button {
-  position: absolute;
-  bottom: 14px;
-  left: 10%;
-  width: 80%;
-  padding: 12px 4px;
-}
-
-@media (hover: hover) {
-  .photo button {
-    opacity: 0;
-    transition: opacity 0.2s;
-  }
-
-  .photo:hover button, .photo button:focus {
-    opacity: 1;
-  }
-}
-
 .caption {
   margin-top: 12px;
   gap: 6px;
@@ -117,24 +96,7 @@
   font-size: 18px;
 }
 
-.dots {
-  text-align: center;
-  margin-top: 24px;
-}
-
-.dots button {
-  width: 26px;
-  height: 26px;
-  border-radius: 50%;
-  background: #ccc;
-  border: 7px solid white;
-}
-
-.dots button[aria-pressed="true"] {
-  background: #282828;
-}
-
-.sale span {
+.sale span:first-child {
   font-size: 22px;
 }
 
@@ -180,8 +142,5 @@
     gap: 22px 12px;
   }
 
-  .photo button {
-    font-size: 11px;
-    padding: 10px 6px;
-  }
+
 }

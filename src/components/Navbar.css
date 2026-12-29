@@ -1,10 +1,9 @@
-.store-header, .store-header nav, .tools, .tools button, .item {
+.store-header, .store-header nav, .tools {
   display: flex;
   align-items: center;
 }
 
 .store-header {
-  position: relative;
   width: min(90%, 1300px);
   margin: auto;
   justify-content: space-between;
@@ -26,56 +25,9 @@
   gap: 18px;
 }
 
-.tools button {
-  gap: 4px;
-  min-height: 40px;
-}
 
 .tools img {
   width: 19px;
-}
-
-.panel {
-  position: absolute;
-  top: 100%;
-  right: 0;
-  z-index: 2;
-  width: min(440px, 100%);
-  max-height: 70vh;
-  overflow: auto;
-  padding: 24px;
-  background: white;
-  box-shadow: 0 8px 24px #0002;
-}
-
-.store-header h2 {
-  margin: 0 0 20px;
-  font-weight: 400;
-}
-
-.store-header input {
-  padding: 10px;
-  width: 100%;
-  margin: 8px 0 16px;
-}
-
-.close {
-  float: right;
-  font-size: 26px;
-}
-
-.item {
-  gap: 12px;
-  margin-bottom: 14px;
-}
-
-.item img {
-  width: 45px;
-}
-
-.item button {
-  margin-left: auto;
-  text-decoration: underline;
 }
 
 @media (max-width: 600px) {
